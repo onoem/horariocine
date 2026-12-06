@@ -1,1 +1,2441 @@
-[]
+[
+  {
+    "title": "CLUB KID",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/club_kid-cartel-13419-1920w.jpg?Expires=1799064338&Signature=DkEoqm40fpcHj5gJFUkoMmSQKjyH-vzJM~8W2XmS8PgBAWXcR661O2Lq4XBtoZsf6SuLAJrVW2LPQJeYtKHVSBZ0v1Au5F4Vqm3IeKzf9dQsaHy8CniYpCcOhbAdzhZV1MLk2etMbpPOtGvtOh9TW26TPFFVZ33gropZcESVQCuumTIHl6q6NFdfWZNemja-DIQnzUUBtcLNoylMTvRPM-YXVulCofGWoCxdW0wGq20bUX0fnGBpP5dXUN9QGy14oemKV5oxI3DftcfAYPcnaGoqA~ffyWU2D81KkMcC~-TCwGTEVtLEui-Ip0oIdLM96nNQTWvEVSLKwdyno6m53w__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Jordan Firstman",
+    "cast": "Jordan Firstman, Reggie Absolom, Diego Calva, Cara Delevingne, Kirby Howell-Baptiste, Coileen Camp, Ben J. Pierce",
+    "synopsis": "La vida d'un promotor de festes underground en decadència dona un gir quan ha de fer-se càrrec d'un fill de 10 anys l'existència del qual desconeixia.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94865"
+          },
+          {
+            "time": "17.25-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94858"
+          },
+          {
+            "time": "19.30-VOSE Streaming amb l'actor DIEGO CALVA",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94817"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "11.30-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94877"
+          },
+          {
+            "time": "16.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94856"
+          },
+          {
+            "time": "19.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94857"
+          },
+          {
+            "time": "22.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94866"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94867"
+          },
+          {
+            "time": "16.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94880"
+          },
+          {
+            "time": "18.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94859"
+          },
+          {
+            "time": "20.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94868"
+          },
+          {
+            "time": "22.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94869"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94870"
+          },
+          {
+            "time": "15.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94860"
+          },
+          {
+            "time": "19.50-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94861"
+          },
+          {
+            "time": "22.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94878"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "12.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94881"
+          },
+          {
+            "time": "18.25-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94862"
+          },
+          {
+            "time": "20.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94871"
+          },
+          {
+            "time": "22.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94872"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94873"
+          },
+          {
+            "time": "18.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94863"
+          },
+          {
+            "time": "22.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94879"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "12.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94874"
+          },
+          {
+            "time": "15.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94864"
+          },
+          {
+            "time": "18.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94875"
+          },
+          {
+            "time": "20.10-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94882"
+          },
+          {
+            "time": "22.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94876"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "FATHERLAND",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/fatherland-cartel-13457-1920w.jpg?Expires=1799064338&Signature=B3D9PY-NEWbf14kD6Yq32u95lTR521S74BENG3fkWERnUJWKLnPf5~P9xqdowHoXrW62C-TB2MvlAAmEHUPKVATHmBcDng6KjkKLGfguzwctsmXoWOd1kuV6Q06AiaSgyrNAxSuacckJqmWQ-x8F-bujSkCUB~L8Fw4Rg9rDJbd3r4bCYnX3IjYhN7n8HmuET0mMeF-y~irA0pki2zCqt9dH~A5J6XSbwBFT7rOGCA8Ar5cZNiWGeJmhwMqsosk2KTtB62kyWMejyGOyYv~HlN7GCdMm-QOQCJXsBvYDlNqPFUCtl6ornTczjC0nbm8DOTBUYtjaQoe-JYHt4elVFg__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Pawel Pawlikowski",
+    "cast": "Sandra Hüller, Hanns Zischler, August Diehl, Devid Striesow, Anna Madeley",
+    "synopsis": "La relació entre l'escriptor guanyador del Premi Nobel Thomas Mann i la seva filla Erika, actriu, escriptora i pilot de carreres. En l'apogeu de la Guerra Freda, i després de tornar a casa després de setze anys d'exili als Estats Units, Mann i la seva filla emprenen un desafiador i emotiu viatge per carretera travessant una pàtria tan dividida com la seva pròpia família.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94909"
+          },
+          {
+            "time": "17.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94910"
+          },
+          {
+            "time": "19.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94911"
+          },
+          {
+            "time": "22.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94898"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94903"
+          },
+          {
+            "time": "18.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94912"
+          },
+          {
+            "time": "20.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94904"
+          },
+          {
+            "time": "22.30-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94894"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94905"
+          },
+          {
+            "time": "15.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94899"
+          },
+          {
+            "time": "17.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94897"
+          },
+          {
+            "time": "18.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94913"
+          },
+          {
+            "time": "22.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94900"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94906"
+          },
+          {
+            "time": "15.20-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94895"
+          },
+          {
+            "time": "18.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94914"
+          },
+          {
+            "time": "20.55-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94915"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94907"
+          },
+          {
+            "time": "15.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95176"
+          },
+          {
+            "time": "18.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94916"
+          },
+          {
+            "time": "20.30-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95166"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.10-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94896"
+          },
+          {
+            "time": "17.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95177"
+          },
+          {
+            "time": "20.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94917"
+          },
+          {
+            "time": "22.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94908"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94918"
+          },
+          {
+            "time": "17.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94901"
+          },
+          {
+            "time": "20.55-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94902"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "PRIMAVERA",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/primavera-cartel-13531-1920w.jpg?Expires=1799064338&Signature=jpBAfPuUkEp6RXNFrKzoz35Kp4RuoLUGFreul0v9ycFIn2psxPwXcFTufQ0RLMZZEDIRcOmHPpqyvdXNBrpY1ySs4SJhoWBppcVYycXcUyWmIW20l7KMYZ8BVX34mfStgyJSFC2Ps7Vn4pJpr054toIjoI9yQuwNqLAUcNoCnWpWplRpcqugsPSsBm1nIZM~p-7FFkfniPuffNvumz7Z2EcwYVgsJLJ4zNgPVrlqR6SneX~b6~x2Em7~11C4icSZ5J3kdsBd~0bAKz04yKfguFpIFURhcQ0qtLBRIZ~IgJYZXri~TiElVYOS1K6Y59CAu25nejYyeOcXvluG-~Va3g__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Damiano Michieletto",
+    "cast": "Tecla Insolia, Michele Rondino, Andrea Pennacchi, Fabrizia Sacchi, Valentina Bellè, Stefano Accorsi, Miko Jarry",
+    "synopsis": "Venècia, segle XVIII. Cecilia és una virtuosa del violí de 20 anys que roman confinada en l'orfenat Pietà. La seva única escapatòria sembla ser el matrimoni. No obstant això, la seva vida canvia quan Antonio Vivaldi, un compositor brillant i ambiciós, arriba com a nou professor de violí. Sota la seva tutela i a través de la seva música, Cecilia troba la força per a desafiar el destí que abans semblava inevitable.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "11.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95009"
+          },
+          {
+            "time": "16.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95025"
+          },
+          {
+            "time": "18.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95007"
+          },
+          {
+            "time": "20.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95019"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95020"
+          },
+          {
+            "time": "15.25-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95021"
+          },
+          {
+            "time": "18.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95013"
+          },
+          {
+            "time": "21.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95014"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95022"
+          },
+          {
+            "time": "18.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95023"
+          },
+          {
+            "time": "22.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95032"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "11.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95015"
+          },
+          {
+            "time": "17.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95016"
+          },
+          {
+            "time": "20.15-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95030"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95008"
+          },
+          {
+            "time": "15.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95027"
+          },
+          {
+            "time": "18.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95017"
+          },
+          {
+            "time": "20.35-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95028"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95010"
+          },
+          {
+            "time": "18.25-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95024"
+          },
+          {
+            "time": "22.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95029"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "11.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95011"
+          },
+          {
+            "time": "15.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95012"
+          },
+          {
+            "time": "18.50-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95018"
+          },
+          {
+            "time": "22.20-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95031"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "I WANT YOUR SEX",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/i_want_your_sex-cartel-13599-1920w.jpg?Expires=1799064338&Signature=Fb7s8wuDrCbx6mmZtNv4PaSab5-kLuFebQyWdI-UJ0aB5dSlCez7V-k-2o9B5Vs9dzxb9JHJQcMDRPdcF95f4xrTFypb159rP~zvG3ofgckOHKrK4jewEz0kM9FK2d6hx2uH6sWC2n30OJaurJs6E6OzPw-jPr9~~T85cUnaGI62WHOHqLhBsHd0UDreP59beKS319L3zuOzmD3W8dr3-bzr7OSTY-JmscJPLCOAZz4RSsu30TwoXRYaeaObJaoty2i~U~k3hOdm9~E2nU-xvNUZgco9pviq~tIvJMbw9cQFykIsRMALPv5828ID9~kFHNatVf3h1tVXudit8d4BuQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Gregg Araki",
+    "cast": "Olivia Wilde, Cooper Hoffman, Chase Sui Wonders, Mason Gooding, Margaret Cho, Johnny Knoxville, Charli XCX, Daveed Diggs, Roxane Mesquida",
+    "synopsis": "Quan el jove Elliot aconsegueix treball amb la provocadora artista Erika Tracy, les seves fantasies es fan realitat en el moment en què ella el convida a convertir-se en la seva musa sexual. Però aviat Elliot se sent aclaparat en ser arrossegat per Erika a un món de sexe, obsessió, poder i traïció.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94919"
+          },
+          {
+            "time": "15.55-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94920"
+          },
+          {
+            "time": "20.40-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94933"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94921"
+          },
+          {
+            "time": "15.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94922"
+          },
+          {
+            "time": "21.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94931"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "12.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94930"
+          },
+          {
+            "time": "15.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94936"
+          },
+          {
+            "time": "20.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94937"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94923"
+          },
+          {
+            "time": "19.25-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94934"
+          },
+          {
+            "time": "22.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94938"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "12.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94939"
+          },
+          {
+            "time": "16.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94940"
+          },
+          {
+            "time": "22.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94924"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94925"
+          },
+          {
+            "time": "16.10-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95169"
+          },
+          {
+            "time": "19.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95178"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94926"
+          },
+          {
+            "time": "17.10-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94935"
+          },
+          {
+            "time": "20.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94941"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TRINIDAD",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/trinidad-cartel-13556-1920w.jpg?Expires=1799064338&Signature=UICYScslkuIiPZQ33Nuo2bKNmPjD4YczPhbR62hltXmXtjkE2h4SmRSabYe1jvPqf1V6IU4IzQxf6oKRd~6V2rwSa2H~9uhKvToSeHYGrkY-2gTjE~cC-STThJcKLuZdUyNWSOmCd7YsUvz0iYlo9typ1j2lnaLUfvUI9reP3DDP6fyLY8ERjuoSlM8-yDts5DACM5zwSnZSMbJGhJbGgdov0pbJBcs3D0rwxYKUoHFUfpLXtQuhlMtqTbEOp7dGGx91Ipva~rwP13n2fY3DzPb9l2A4KbUNO1rcph5oO4dvJ6Pm-AEBJispnFPFuRePcQ~e6s~zdE-eCVUmI0l7rA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Laura Alvea, José F. Ortuño",
+    "cast": "Gabriela Andrada, Karla Sofía Gascón, Paz Vega, Sofía Allepuz, Milena Smit, Guillermo Bedward, James Giblin, Alfonso Sánchez",
+    "synopsis": "A la fi del segle XIX una jove espanyola anomenada Trinidad arriba al Salvatge Oest acompanyada de la seva mare i de la seva germana fugint de la justícia que la persegueix al seu país. Desafiant els rols que la societat de l'època imposa a les dones, Trinidad descobreix la seva innata habilitat amb les armes, un talent que li permet sostenir a la seva família, però que també la converteix en blanc de prejudicis i enemics, entre els quals es troben la viuda Bronson. Quan la jove pistolera és acusada injustament d'un crim que no ha comès, Trinidad es veurà obligada a convertir-se en una fugitiva, liderant una banda de delinqüents que l'ajudaran a planejar la seva venjança.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95051"
+          },
+          {
+            "time": "20.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95055"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "20.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95056"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "20.35-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95053"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "18.40-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95057"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "22.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95058"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95052"
+          },
+          {
+            "time": "20.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95059"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "15.20-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95054"
+          },
+          {
+            "time": "22.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95060"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CARAVAGGIO",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/Caravaggio_One-sheet_ESP-scaled-1920w.jpg?Expires=1799064338&Signature=WDD3LlFwEqIdy8nfa8SdV7-NxgNqVWjyufAwGSUnDA0~i3cKGzvKRvWvTeUe39xhCViBONaoz35CKDs1DgVzaIdt2lWzXDWFhf44w2noWW4~0DGjcHZghB8j8J1TsFSeG8H1B0UGVQrSfZqysCV10SUIVRRfbG0Q2lDn-ghK8H~5365l2DROpuN1-1Jm0IJSiZps5Rtd-K9mw~cbR78VuigX~M5Tz~c~JxTing1GMjVIqwIrwKbwkryVcbOPFOHYJe92NYSvUZV15dDCLTLptEi7B5d5qSEY6BNOUEivUL9IL~yV24KFQ8ncJPHfB2EESc-x6fzqo~1m6vZ2FNNvcg__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "David Bickerstaff, Phil Grabsky",
+    "cast": "Documental",
+    "synopsis": "Després de cinc anys de preparació, aquest és el documental més extens mai realitzat sobre Caravaggio. Amb una obra mestra després d'una altra i el testimoniatge de destacats experts de tot el món, submergeix al públic en els relats ocults de la vida de l'artista, desentranyant pistes incrustades en el seu art.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "17.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95123"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "15.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95124"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "20.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95125"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "15.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95126"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "17.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95127"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95128"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "15.40",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95129"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "LOS CAZAFANTASMAS (1984)",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/los-cazafantasmas_wilder-cartel-1920w.jpg?Expires=1799064338&Signature=nEXpLo7n~28y15rErPp8UO1d3NSGm054zmZKrM5z8kiPK3pKmgC1KNzDYFEtDF1W91r-sLyqAyXW~I-yOO0RlxzcArqducsWwrqvlAX6YpGu2pELgEqhoq~cPewz85Y0htT-SKXBJit9GdGsY252w6muoDBz-YVP0mTtx2QLLjImZFDuTwlxrNGmQFa3d8KLJ2inHeC9ciA3WuaJZRIdSrmrO3tBf2sEJ5XuYFxB~go26y51q2FkNQLTQDG-Nnfdd8~i29wXIs-hhCa7-Dhpm7~6fc6loRX8OR3HstHMZmaxca3QH0pwk~IbG1bTjf-vp9yFh9JrFhZIdaxG5fw3Bw__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Ivan Reitman",
+    "cast": "Bill Murray, Dan Aykroyd, Sigourney Weaver, Harold Ramis, Ernie Hudson",
+    "synopsis": "Als doctors Venkman, Stantz i Spengler, experts en parapsicologia, no els concedeixen una beca de recerca que havien sol·licitat. En trobar-se sense treball, decideixen fundar l'empresa \"Els Caçafantasmes\", dedicada a netejar Nova York d'ectoplasmes. L'augment sobtat d'aparicions espectrals a la ciutat serà el presagi de l'arribada d'un perillós i poderós dimoni.",
+    "showtimes": [
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "18.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94884"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "NEBRASKA",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/nebraska-wilder-cartel-1920w.jpg?Expires=1799064338&Signature=qfsyl7g9lq5eK6xhiMXYPRu9CjcTyYK9OPqeMzazANen0InzaMCimST39MbvmoBjOd4h5BTk8HEQpiG~63qP51-mhU0dx318PP5esDzV9CuL-33g4~71ktlygfYgIgw~FwGVhmB1u8-uZKAOfutvk5vh3Qz1n075EUq4qmI-p3D3Mf5rhBtogcblaUY11yXjjVor7XQi6sJ4J4lAxQRH~fJi6vwHDjRp-iIUcNR2ZXieBVnJHQV8FSQrI1xdlStTUMd31DXcaUNCYJxuDNB0jnkF7CQZqjZY2ltnxLJJ7rkrtVNB5p-i3KlSB9ySNMfURXx8mrqAMZoP5pN6VUDlQg__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Alexander Payne",
+    "cast": "Bruce Dern, Will Forte, June Squibb, Stacy Keach, Bob Odenkirk",
+    "synopsis": "A Woody Grant, un ancià amb símptomes de demència, li comuniquen per correu que ha guanyat un premi. Creu que s'ha fet ric i obliga el seu recelós fill David a emprendre un viatge per a anar a cobrar-lo. A poc a poc, la relació entre tots dos, trencada durant anys per l'alcoholisme de Woody, prendrà un caire distint per a sorpresa de la mare i del triomfador germà de David.",
+    "showtimes": [
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "20.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94886"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "RUEGA POR NOSOTRAS",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/ruega_por_nosotras-cartel-13449-1920w.jpg?Expires=1799064338&Signature=FpOrO0VUT-TLGrmbhVvKcDjeixICgruKgR-w2V7C3yqm9oS0to1VVjQUaSmaRSMVAvO8kDsKsROceQJ3nFq2H0tKuJXAC3FB-VKrpvOQAZoRNuBg5a7bzb1wAgIBbI4yicH7O9qsCGt2d8PrB5aBkdRzWnsn67ZSA5clC03W4QSzC2SpSIwHosShc-eRgziqkru1yulu8ujhA3ESpuOo12d6LxjemQcijUABmQ9ulkfumtSheIaOUBLJ6GbkdTh9pQ7MCZpBQzHCYk3xnmE4-8kf7~fN1Hm4aofeijUgBVA0EdVNJTc0ZL6i9Hft34Wh9pAx-56fWwgHa9YBuCcAVw__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Daniel Monzón",
+    "cast": "Zoe Bonafonte, Manuela Calle, Adelfa Calvo, María Cerezuela, Carla Domínguez, Malena Gutiérrez, Belén Cruz, Bea Segura",
+    "synopsis": "Any 1974. Ana té 19 anys, viu a Barcelona i és -a ulls de la seva acomodada família- una noia rebel. Després d'una fugida nocturna, el seu pare decideix posar-la en mans del Patronat de protecció a la Dona, institució especialitzada en “dones caigudes o en risc de caure”. Ana és traslladada a Madrid per a ser internada en un reformatori regentat per monges i sotmesa a un brutal règim disciplinari. Allí tractarà de sobreviure buscant consol i suport en l'amistat d'altres noies en la seva mateixa situació, especialment la de Sole, una noia de poble amb una vitalitat contagiosa que connecta a l'instant amb ella. Aquesta lluminosa amistat serà el que mantindrà a Ana redreçada.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94954"
+          },
+          {
+            "time": "19.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94943"
+          },
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94951"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "18.00 Cinefòrum amb l'actriu ZOE BONAFONTE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94812"
+          },
+          {
+            "time": "19.15 Cinefòrum amb l'actriu ZOE BONAFONTE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94814"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "11.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94944"
+          },
+          {
+            "time": "18.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94945"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94952"
+          },
+          {
+            "time": "19.25",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94946"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94942"
+          },
+          {
+            "time": "19.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94947"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94955"
+          },
+          {
+            "time": "17.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94948"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94949"
+          },
+          {
+            "time": "16.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94950"
+          },
+          {
+            "time": "18.40",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94953"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL DIRECTOR",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/el_director-cartel-13582-1920w.jpg?Expires=1799064338&Signature=Kq6dt0NDu1PSgif1Kz8oUfY0u9~ToUfvAnuMwl065um2fWA6OmyLeVka~7bknH17Bmg9wY4VW1ZHf-ufnau8RxN1JEsNVETL124f1FCclFs6qwTTYWjypOjSvFefAjDUsacqbpqBvq96Gpykxz2nostfn28tmkg3s5Utc4p1vzINwR3C5Bhxqf-BgE0s-W-BWkjkpJcZP8mHwaIlRzS26gkz-qzP8BTESFn1SmopDQvDuxbqduprtxtr0ptAC~oY9MvaNqmGx~-VWmrmwC-afTRwjAhfw1SSzVimHqE-RfTw04p1JfFI5U75z2D6z6BGUDYMnalYXtNTWD6~99sfoQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Dani de la Orden",
+    "cast": "David Verdaguer, Alberto San Juan, Carmen Machi, Nacho Fresneda, Emma Vilarasau, Fernando Colomo, Fernando Cayo",
+    "synopsis": "Després de més de dues dècades cobrint guerres i conflictes, el corresponsal David Jiménez és nomenat director d'un dels principals diaris del país. La seva defensa d'un periodisme rigorós xoca des del principi amb els interessos ocults del diari, protegits per Cardenal, l'editor. Aviat, la capacitat de David al capdavant de la redacció serà posada a prova...",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "12.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94982"
+          },
+          {
+            "time": "19.50",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94983"
+          },
+          {
+            "time": "22.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94990"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94991"
+          },
+          {
+            "time": "17.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94977"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "11.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94992"
+          },
+          {
+            "time": "18.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94984"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94993"
+          },
+          {
+            "time": "18.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94985"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94994"
+          },
+          {
+            "time": "18.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94986"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94987"
+          },
+          {
+            "time": "17.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94988"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94989"
+          },
+          {
+            "time": "18.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94995"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ORO SIN LEY",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/oro_sin_ley-cartel-13518-1920w.jpg?Expires=1799064338&Signature=dXHsPSWlTO~oUh0RkjRU07mQe3MPtM5DNgLAhgMjl7lqlZ10B8-PvzOZm6gNbxHLWimq4JIieIYKNNIVVNyhU7pMIh9cbCrwMdZGfii2t52LGzXxbgQo0NamiCIJwP83xLhVX9-C1NBE6dmD~owj30IV7ppNRmjsMpEEdOgGKGRfNOyVTVzJ4Zh~daoi6zv~glpqhCs6v1AVfKdtp~rbFXV9V8uCkiZPtNCBl6tYkVkMUn35xt49hL1doWWV7aXQ6zsbYpW1k9j2wPulPhQ-ZpenuqPrV~zRZm74MnUnReXeSAUfSTy2q20BxeVxmxR31QVM81dOX9tHH4Be4sf6uA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Padraic McKinley",
+    "cast": "Ethan Hawke, Russell Crowe, Julia Jones, Austin Amelio, Sam Hazeldine, Avi Nash, Lucas Lynngaard Tonnesen, George Burgess, Jeffrey Hallman",
+    "synopsis": "Oregon, 1933. Samuel Murphy és separat de la seva filla i enviat a un camp de treball. Un dia, el alcaide Clancy li ofereix la possibilitat d'alliberar-lo si aconsegueix passar or de contraban a través d'una perillosa senda salvatge. Fins a on serà capaç d'arribar Murphy per retrobar-se amb la seva estimada filla?",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "16.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95173"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94978"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94979"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95174"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "16.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94980"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "15.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94981"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "16.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95175"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "WILD HORSE NINE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/2026+-+Wild+horse+nine+-+tt15799564+-+Espa%C3%B1ol+3-1920w.jpg?Expires=1799064338&Signature=HRhSQDxxS2VicEoey87PFOHa-RzcLZyuMY2Aw-CZxUFIpjuLbO7r91-ruXDxOH6lo~ruGLVRDCfMHZEicEPb2mDgB~gB~onT9ZBxL5ywrPVDaVCYHB1BtPC3kVsyLLJ24-smXsm63ao3OQ-OjWEfz2rKlGRHrzjk609rtxDder5s5O0mNK-nBBrE~JWZwL1Ad52oNaEQ1fa4Zl2k38YrJFzbfMwWM~hcEebYXVBuSBfPUprWwMWMqcUGQ92isgkdZBb5O797vxqI4bPCwHaa73pHltqIorwfSbgc~Lku68quajo2~cm6vmyphJQtYgg-vGi3WFY70qJWkQRPUAFx3g__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Martin McDonagh",
+    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey, Mariana Di Girolamo, Ailin Salas, Tom Waits, Samuel Wayt, Morgan grace Champ",
+    "synopsis": "Poc abans del cop d'estat xilè de 1973, els agents de la CIA Chris i Lee són enviats des de Santiago a l'Illa de Pasqua pel seu cap d'oficina, MJ. Entre les emblemàtiques estàtues de l'illa, i mentre els veterans companys s'enfronten als seus foscos passats i a les conspiracions del present, el nou vincle de Chris amb dos estudiants rebels amenaça amb donar un gir inesperat al viatge de tots a aquest remot paradís.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "11.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94956"
+          },
+          {
+            "time": "22.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94957"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94967"
+          },
+          {
+            "time": "16.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94968"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94958"
+          },
+          {
+            "time": "20.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94959"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "11.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94960"
+          },
+          {
+            "time": "20.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94969"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "12.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94961"
+          },
+          {
+            "time": "20.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94962"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94963"
+          },
+          {
+            "time": "20.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94964"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "11.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94965"
+          },
+          {
+            "time": "18.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94966"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/la_bola_negra-cartel-13379-1920w.jpg?Expires=1799064338&Signature=AxvSGgxNjOLys~zDZaiX8TBxx1M4wR0Bl8So3IHJDwOxejTNu35YSmRfO~EHI6IZ4aBcv9PNiWfKKCl4MgJs4bu-CxXhAjlEtmrJWwk7S2fEbpUeyP3Z0Se4VW3WWzuLHc2seDUIXYqQgRAtyZ4vdhX9uJdbk8wIcz39XgeezIELeM48SYDg4xrNHIaPLxYsyE6UDeHH6Z134xAcc5el2OOJXKvwOiIYx~KxKNlZl7lhNHeK-H4NAtShZdWjAVxq7W04E50c5FFEFqybG0SZVz19xJqbvoJgUtqS89~c86aGBEaQ-ux26CJGOhlN6ITdan2lRxm~hiAkhVUYcdLbhw__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Javier Calvo, Javier Ambrossi",
+    "cast": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes, Lola Dueñas, Glenn Close, Penélope Cruz, Antonio de la Torre, Natalia de Molina",
+    "synopsis": "Les vides interconnectades de tres homes en tres èpoques distintes. Tres existències íntimament lligades per la sexualitat i el desig, el dolor i l'herència; i una de les últimes obres, inacabada, de Federico García Lorca.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "21.50",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94887"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "22.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94891"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "15.40",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94889"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "15.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94888"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "19.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94892"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "15.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94893"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "22.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94890"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL MAL PADRE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/el_mal_padre-cartel-13560-1920w.jpg?Expires=1799064338&Signature=s3q84Ych-WRykBkXrrFlE7TCGV1PvfltbY3vH1bGIW1RbEZdTeJ67m5D6iKxuiw--PN9QpsAVBhIKoze9~ssdNTzdmfAMqr0-ccEKOdIQdZxu2LGX1gHWQ~6Epw11syb3jCQY-p08e5XragUHJ84CL8-ys-0aLaDIv05JAKC0gWtIG5nJTVON9BzajATswDQcWOk1Lp3GvBAbLRtjZnwz74iiFCdV8mKl3510ChvlM6CMCCbkvh~P8wwxEYkoTDxopPbwPJcg5ihOJ~HglSIWR-Wa3LgxiKv8md1YAQKNBdqpZnK1LgNfDK9SykyR8uc3ACHkr0VY698Ul9vYlwN~w__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Roberto Bueso",
+    "cast": "Eduard Fernández, Adam Jezierski, Francesco Carril, Meritxell Calvo, Cristina Plazas, Berta Bolufer, María Maroto, Sonia Almarcha",
+    "synopsis": "Santiago Balmes, cèlebre escriptor i acadèmic, reuneix els seus tres fills abans de Nadal per a fer-los una petició: passar uns dies junts a la casa costanera on estiuejaven en la seva infantesa. Per als germans, distanciats del seu pare des que anys enrere abandonés a la seva família per una altra dona, la invitació es converteix en una oportunitat per a confrontar velles ferides i tractar d'entendre qui és el seu pare. Especialment per a Alberto, el fill menor, a punt de convertir-se en pare per primera vegada.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "12.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95101"
+          },
+          {
+            "time": "18.40",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95095"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95102"
+          },
+          {
+            "time": "18.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95096"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "15.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95103"
+          },
+          {
+            "time": "20.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95091"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95092"
+          },
+          {
+            "time": "18.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95097"
+          },
+          {
+            "time": "20.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95104"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95098"
+          },
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95093"
+          },
+          {
+            "time": "18.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95099"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95094"
+          },
+          {
+            "time": "18.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95105"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95100"
+          },
+          {
+            "time": "20.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95106"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TODO EL MUNDO QUIERE A BILL EVANS",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/todo_el_mundo_quiere_a_bill_evans-cartel-13570-1920w.jpg?Expires=1799064338&Signature=Igbm7dttfprix1p-yuHdard0fvnAqZ1PXCVQv9xGI4y5HFFrwo36tacefPoqLHnKIDkxmve5BSmdnwTH5srIyam9TycyZT9-yYHJlmjp-vMjdBq8bSyKnurQbCSXqK4CeBiPMfMgpnuLIp67uupoIzG9D1hqpCn5ix3a5867qlvayKOgOLjU6RZq56XOYJXpZpWcVHt6BraNJr9OxlhDSyuqrcOHJaOwY4nP4plMvPbcgJFQCFzyA-NoM8xsP4xx1Koca8qWrqAfPBuGaycNzdaGcpjfedQF00WU93FNk0Qh~dKwdcS7MYL2Tz5CWvYfexXwnkankSeHo~8w~jXH2w__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Grant Gee",
+    "cast": "Anders Danielsen Lie, Bill Pullman, Katie McGrath, Laurie Metcalf, Barry Ward, Valene Kane, Diarmuid de Faoite, Juliette Crosbie",
+    "synopsis": "Juny de 1961, Nova York. El llegendari pianista de jazz Bill Evans ha trobat la seva pròpia veu i ha format el trio perfecte al costat del contrabaixista Scott LaFaro, la seva ànima bessona musical. Una residència en el Village Vanguard culmina amb la gravació en directe, en un sol dia, de dos dels millors discos de jazz de tots els temps. Dies després, LaFaro mor tràgicament en un accident de trànsit. Paralitzat pel dolor, Evans deixa de tocar per primera vegada des de la seva infància. Aquesta és la història del que va succeir poc després a una de les figures més influents i amb més talent de la música del segle XX.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95045"
+          },
+          {
+            "time": "15.30-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95043"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "16.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95046"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95034"
+          },
+          {
+            "time": "22.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95047"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "12.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95035"
+          },
+          {
+            "time": "21.45-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95048"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "22.10-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95049"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "10.15-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95050"
+          },
+          {
+            "time": "14.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95044"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "22.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95036"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "HERMANAS",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/hermanas-cartel-13441-1920w.jpg?Expires=1799064338&Signature=TTsePlOCTgAOAdFv2c7zW3udVTr0tz~1yAInXsxbJ8MhWrdjYzumml-ET7C0Wiz~jsSUg5ZaXh0FrU0BM4d8HzMSGXOSQrWlFBvyPKiDMHbmn6MY8uTnbCoNs2rHs5kJcJ37WuCr-G2O7CJ7I~x1gtiWzU6V54GGS-7w-fkGswx5RGxBlJ8HM0DnCnZA0VK3x1GghCkJdzsXn4oj3E-yN5J4-qPksKiZgIiEd43j-3fQw~64WZ4Fm2yXsyls6LGF7-gxcNQnCC3kJvTySuW0h2IiQJOaA2UryOj~xBVT3hCaMXWgK03x4rDJZSyRqMrs3M-1bRLSFM-b41yJkKamCA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Ione Hernández Sanz",
+    "cast": "Elena Anaya, Emma Suárez, Carlota Keiko, Leon Martínez, Josean Bengoetxea, Nora Otxoteko, Elena Sáenz",
+    "synopsis": "Chelo és una dona que vol divorciar-se del seu marit Javier i construir una vida lluny d'una relació que ja està acabada. Marta és una periodista que no pot arribar a tot amb un passat que arrossega i a vegades fa mal. El que elles no saben encara és que aquell estiu, una festa i una reunió familiar canviarà les seves vides. Lucas, el fill de Marta de 18 anys, és acusat d'agredir sexualment de la seva cosina Sofía, menor d'edat. La denúncia de Chelo cap al seu nebot trencarà llaços, portarà el passat al present i posarà sobre la taula la duresa de fer mal a una part de la família per a protegir la integritat de l'altra.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95075"
+          },
+          {
+            "time": "22.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95078"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95079"
+          },
+          {
+            "time": "20.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95076"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "10.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95080"
+          },
+          {
+            "time": "18.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95083"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "12.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95081"
+          },
+          {
+            "time": "22.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95077"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "18.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95082"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "13.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95171"
+          },
+          {
+            "time": "21.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95179"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "17.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95084"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SANGUINE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/sanguine_2026-1920w.jpg?Expires=1799064338&Signature=I63h5UEx414lyQ7YyPhV5ZUKnWtVDupptSZSMeQNb~JI5ZUZnV5CzXqEqNoAxwDgRTh64OzEX-8Wbru9ge09JabN90cuslEvuWxbtyHu9YjJgUxEsir0qw7oU-mw~vN5K40~u6Oaa3ECmBqfHcfbgbty1kfu~QIosIxvXdArVcVvFmjToMp5IfuG4lIpozkHB9EY9uFyr9UW~Ctg1DmLDAeV8~peT7eJKrI-mkKoJFABhXb2B8dCe2SgjVQq5SzUkJ4A11XPpl6ReR6GDJWH4GRArB5D2n6Kdm4P2RkarWNsY4BQPk7L5kuv8j0D7IB1KVjOLl0JB8tN22kMFgDwpQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Marion Le Corroller",
+    "cast": "Mara Taquin, Karin Viard, Kim Higelin, Stefan Crepon, Sami Outalbali, Sonia Fadi, Edouard Ducamp",
+    "synopsis": "La Margot, una estudiant de medicina brillant però insegura, lluita per sobreviure al ritme frenètic de les seves pràctiques a urgències. Tanmateix, l’esgotament no és el seu problema més gran: una onada de pacients joves són ingressats amb símptomes inexplicables que desafien tota lògica clínica.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "12.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95112"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95110"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "17.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95113"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "12.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95114"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "15.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95115"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "15.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95116"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "13.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "LOS JUEGOS DEL HAMBRE: AMANECER EN LA COSECHA",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/los_juegos_del_hambre_amanecer_en_la_cosecha-cartel-13461-1920w.jpg?Expires=1799064338&Signature=HM7~vgnCn9vrQxmYhx1KSOiX-nQBIQRMzKYRTWOFIQ52IORw~vO9a2DVKdx0~7MsTgbzi7DByA4ydZEilXgkYhm44m8HLlz6kuBubsyRAVXvWZGZ6Z9k3nuHbxHEssVYZEUcDdUhBS8Ef9WDUhz5hqvpYOjMUfpbXjRUMOsuT2Es3STxqFNldvAJpgNaOan5ty2KGkyoCXJsPcAHjxGrZ1HXYNTVYHjZhmRS~thW3LIrBceJ9ycXazV0JRGIHeYWvzohAQh-H4Z4jtCg5UTTA0sPPTAXmUO4zlMdldiza6M5L15waiiHuZ-73YZvkx0D6a4t7Pqqj~XIwHaRTZB16Q__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Francis Lawrence",
+    "cast": "Joseph Zada, Mckenna Grace, Whitney Peak, Ralph Fiennes, Elle Fanning, Jesse Plemmons, Kieran Culkin, Lili Taylor, Glenn Close, Maya Hawke",
+    "synopsis": "El món de Panem 24 anys abans dels esdeveniments de la primera pel·lícula, començant en el matí de la collita dels 50è Jocs de la Fam, també denominats com el Segon Vassallatge dels Vint-i-cinc. Allí participa un jove Haymitch Abernathy.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "15.00-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95085"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "12.00-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95088"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "21.30-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95089"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "15.20-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95086"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "22.20-VOSE",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95090"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "21.30-ES",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95087"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "ROSE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/rose-cartel-13564-1920w.jpg?Expires=1799064338&Signature=H~R35GImHOI4~2TMV7o8~ks-bPcj9xAA9Dx97JL2JrsbIZHQkRfsw6ruq-uaaRUzuK2Gf9PSH4jjE91dAEnAqf8oNnp7xE-l6EESR3ILikU9h-k9-r1FO3xnQqGv8DZByHsdZitr6ZV~uiCasrdi1jSH7QAm6bV~9ztBAV8G6SYAz2rN4AR0FBWup0sDvEwoecb6QVFjXH8smhBGvPVFNrbFbJnKSvNdpQXMW0GvPL5ULOI92Lbz0TnEoD3on1WK17F9LON-5PGPGL0A3vMeVvhmlR8RvCmS9zaLlWIE7lQnKBCNW2KYlos4vnbOrNC8KQey55-w3XD-qQHTsEf2OA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Markus Schleinzer",
+    "cast": "Sandra Hüller, Caro Braun, Godehard Giese, Marisa Growaldt, Robert Gwisdek",
+    "synopsis": "A principis del segle XVII, un misteriós soldat arriba a un aïllat poble protestant d'Alemanya afirmant ser l'hereu d'una granja abandonada. Encara que demostra ser un bon home i s'integra en la comunitat, les sospites dels vilatans sobre la seva identitat augmenten i obliguen a un ajust de comptes.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "13.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95061"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "14.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95062"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95063"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95064"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "13.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95065"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95066"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "13.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95067"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "IRON BOY",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/iron_boy-cartel-13447-1920w.jpg?Expires=1799064338&Signature=EeqVKypxiyqupZ11EjygA~S3b~lBQyyC-s0EHct5w~tqi8PUuFGhkCFTXwKhhAjumizsljjW-zrqdfBLZEn-fnRkO58EoUoBmYBju8b2o13Pk8rWs7l3zOlhVDWyTb5FTWtBn43C5YupnamyS1gyDJTEqJaB9BYonEJlCy5P6bxbQjiJ7jTdqg-K7hHIkMUt~HxbgjjmP2TTi~j0T7uMD--5~2L1~cbx2bttKUUeBMMtNsVebbLyE6sVo6dihhNYXCJiE-4Fg0~3WfFioPtHhYN-8L4HysydxQiXc2uZHBE23OFTxjxA9-ey4pFfOJ7~6pCsl0CVj3EuY7h6tthbhQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Louis Clichy",
+    "cast": "Animació",
+    "synopsis": "Christophe, un noi d'11 anys, intenta seguir els passos del seu pare ajudant en la granja familiar en la qual viuen. Però tot canvia el dia que ha de portar una cotilla metàl·lica per prescripció mèdica, que l'obliga a desatendre les tasques quotidianes de la granja. Aquest canvi sobtat, no obstant això, donarà a Christophe l'oportunitat de descobrir noves passions com la natació o la música i fer amistats que marcaran la seva vida per sempre.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "13.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95138"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "17.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95139"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "17.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95134"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "17.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95135"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "12.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95136"
+          },
+          {
+            "time": "17.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95140"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "20.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95141"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "19.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95137"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL SER QUERIDO",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/el_ser_querido-cartel-13289-1920w.jpg?Expires=1799064338&Signature=Cr0schEAgVBw5pXSfoDPCkaxmGIcMnjQ32QhDO9x7Q143~h~CPK93PnPMrBqzLjUqVmk6Rg0JTym6YtB4N0efDvEML9iGmsrlBT2t1SQT5rVF23akJt9xX8GCnBc8AA-FWnVVCJHUrwqdhcPMAPbqKRXaDch-uHijKMHehUs6tffAmlU2XvYaEr34t9COzsDxZPFtQFbEUmBiFCySw9p9HAx5UmGKKenVGQkkaPQdFuZ1fENdW7999j66v7~TgLrasNSe0Eja8Ne1f-r~7d3E2YZn32CzTATutaz3l9JXqCTcfkaGTCZEeLKhFNe5qWo6CyKu39IVDlN2cgKlGHFbA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Rodrigo Sorogoyen",
+    "cast": "Javier Bardem, Victoria Luengo, Marina Foïs, Raúl Arévalo, Raúl Prieto, Mourad Ouani, Melina Matthews",
+    "synopsis": "L'aclamat director de cinema Esteban Martínez és una llegenda tant per les seves pel·lícules com per un passat marcat per la violència i els excessos. En el seu nou projecte, li ofereix un paper a la seva filla Emilia amb el pretext d'ajudar-la a rellançar la seva estancada carrera com a actriu. Conviure en el set fomentarà una proximitat que no han compartit en anys, però també reobrirà velles ferides que mai van cicatritzar.",
+    "showtimes": [
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "18.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95130"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "15.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95107"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "22.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95131"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "11.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95108"
+          },
+          {
+            "time": "22.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95167"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "16.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95132"
+          },
+          {
+            "time": "19.50",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95109"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "11.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95133"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "UN HOMBRE EN UN PUENTE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/un_hombre_en_un_puente-cartel-13554-1920w.jpg?Expires=1799064338&Signature=fNZ6Hm80DhSO6zjdP-mkSjwz2JZgA~zWDCU-AbaC3OtZZY2tHIYdEuB75a2OC2ANkv0KXDtn5s8ZuJntSowNO46uzFLnXJ6osO~yPGmyjT52DpQMSYzy9N-eTFki7TIuBXoN51h6yb8HWs9ENSqwdTtVvD8VcgAUKwR2N4UsiYK5ItwXS46EFeqBeu~HNcxVdm9tB~YHNhG5WxTx014eso8ZzmJ4JEFOx-d~v~V4DCNjIpCIkOMnyd9md3duuO~x5wRxqLvK7t2Wu59JjElbjMn8XtQ9m8Qqp2RVwJHBCPJ6BTUwkBtqR9MTT-Fu0p9R4PCiq9p~TPUt-Rw-lUM1PA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "David Martín de los Santos",
+    "cast": "Roger Casamajor, Belén Cuesta, Juanfra Juárez, Font García, Nidia Bermejo, Ruth Diaz, Sofia Allepuz, Puchi Lagarde, Alejandro Escamilla, Sergio Reifs",
+    "synopsis": "Andrés, un home de mitjana edat sense tenir a on anar, torna al seu poble natal a la recerca de refugi. Allí es retroba amb tres figures clau del seu passat: Lluïa, la seva nòvia de joventut a la qual no veu des de fa molts anys; Mariano, el seu antic amic, ara en hores baixes; i Chema, el seu germà, amb qui no es parla des de fa més d'una dècada. Incapaç de trobar el seu lloc, un succés fortuït li porta a conèixer a Liliana, una dona que canvia el seu destí.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94996"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94997"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94998"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "13.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94999"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "14.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95000"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "14.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95001"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "14.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95002"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "WILDWOOD: EL BOSQUE SALVAJE",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/2026+-+Wildwood+-+tt2056785+-+teaser+Espa%C3%B1ol+2-1920w.jpg?Expires=1799064338&Signature=oUNdVmNnd-KsxoY3b4WGFJFX1-r~1i4sd2bo1-FTj3oHVSfU0Z7ldD~jwX0097xIfD8ZfvCiuVuIw3j1t1qcD~SrbXRJ7uwGYqaDjo3KqKEtKOOZWC~7QpBIjYaeqzwRWie0HtNP~8ykat7bqWEgMpYwt0ye9yO~zT02g1GGGzqCs8MW42NICaMyKyjzB5QX823UH5OMzEnIXitnvuk8B-Cb1DJGlQOQkh9U~dXCKcd~9Ydga5-4xM3yC~a-SZFLZcqFhwQ6jczFYcb96nzEIbqecH4jhHAIJGtjB4qUGIlddywsQ-fzD2Gwr9Y4kRKNS5qfkxeaZbZg2Eox5ggWyw__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Travis Knight",
+    "cast": "",
+    "synopsis": "Prue McKeel i el seu company de classe Curtis es veuen arrossegats a un bosc màgic ocult després que el Mac, el germà petit d'en Prue, sigui segrestat per una bandada de corbs. Aquestes aus responen a l'Alexandra, una dona misteriosa que sembla controlar el bosc.A la recerca, els dos amics s'hauran d'endinsar en un món ple de criatures màgiques i perills inesperats, on cada pas els mostra antics secrets. Junts hauran de reunir la valentia necessària per enfrontar-se a l'Alexandra i rescatar el Mac abans que sigui massa tard.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94970"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "13.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94971"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "13.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94972"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "13.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94973"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "14.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94974"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "13.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94975"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "13.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=94976"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL PODER DEL ROSARIO",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/el_poder_del_rosario-cartel-13511-1920w.jpg?Expires=1799064338&Signature=BCLGMK3opJ1Fnm8AszvT2h4nfJp-bfHxV4Dn2AokuS9uw0Io2AZOAv~Ps7iTo39Icwn0QAyBjcSk7wsF50ujxbHJedeTgVK122S4Psk7tRBqSGoSKBaS2SVEsHJiW1DlV-ZOYq5SzulpqX9uU8by3TwkKFXQpgDCbcTySfOxbRhFn4N4bGIDS9jVa-fpgbdvyqTPvdbxYAjYt5hByBZ2trupmoCstaefZhg~MIR~ZtEvHo855XfZjFSX90QN8kAovffeQkRSEfXLGquhUUG3wsFOKUeP2r1b6Bx6UxEzkyUSDl56PhTqbWREkpCr2uoyA-xK51yVQojqBR34pwz-5w__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Tiago Benetti",
+    "cast": "Documental",
+    "synopsis": "Helena es una niña dulce y devota que guarda un profundo deseo: conocer al padre que nunca ha estado presente en su vida. Criada por su madre, Sandra, encuentra en el Rosario una fuente de consuelo y confianza. Decidida a cumplir el mayor sueño de su hija, Sandra se enfrenta a las heridas del pasado y retoma el contacto con Roberto, el hombre que se alejó de sus vidas años atrás. Sin embargo, cuando madre e hija se dirigen al esperado reencuentro, sufren un grave accidente que cambiará para siempre sus vidas y las de quienes se cruzan en su camino.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "11.50",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95068"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "14.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95069"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "13.55",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95070"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "15.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95071"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "16.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95072"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "15.50",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95073"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "14.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95074"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CITAS: LA PELÍCULA",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/citas_la_pelicula-cartel-13505-1920w.jpg?Expires=1799064338&Signature=qVrB5CSBn2k9oyPrg-uXtU51GUwzOIJAAjsuWpROAf6FnNyNL6fRHMKvfY0evwsXtVF-at8lT7JMFcO0978U-qTAFS4o4uWR63UyvH6ZrM9B1V3Sl13WaNwChgumCZ1ZTmF-adhjaZgPuAPIvDq-SCRhgpa8Ioo4I2lgKL1KDZuhZ68GWou~dHwe13NDDCpHCiP1BoL0JCYo2Wm7PYgLMzSO8iUh8PZ06Jkv6Q9gXCURAknDIVHWJmdoyzP6E-WwGeH0h82vADNbaj-SUU4Op7ZPxa3uBa2DD2DrLkEOdCBqhFuHsmEHTV9rbjURpuIvK3LzZaWHVluNPlvoID8oGw__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Gemma Ferraté",
+    "cast": "Natlia Verbeke, Javier Rey, Susana Abaitua, Oriol Pla, Christian Checa, Berta Castañé, Paula Malia, Àlex Brendemühl, Ana Valeria Becerril",
+    "synopsis": "Una comèdia romàntica que entrellaça quatre històries, realistes i aspiracionals, sobre l'amor contemporani. Amb Barcelona com a escenari, les trames es desenvolupen en una de les seves dates més emblemàtiques: el dia de Sant Jordi, quan la ciutat s'omple de llibres i roses. Quatre trobades que exploren diferents cares de l'amor contemporani: una infidelitat a la vora de descobrir-se, una cita a cegues marcada pels dubtes, un enamorament sobtat frustrat que impulsa una cerca i una història que posa a prova els límits del poliamor.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "14.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95142"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "17.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95143"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "13.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95144"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95145"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95146"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TIEMPOS DE ILUSIÓN",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/tiempos_de_ilusion-cartel-13440-1920w.jpg?Expires=1799064338&Signature=pDlntf24s3MWUbD8~DUC0W~C06UbZFUc~BOQLeq70sF8bQvyagAoxvj6z~o00SNtv5hEqHGmZhzOPkry5gWw-Dgc7DA9ECclhKd4w6GCMoUeZTB6QsRGoXfVG0rYskG6nJc-s8qUtU0z69qeJQotJXoEuqaMuN8dzfYlVj9kX-bDgHUUa4YcSjP8ThS-f~Rl0AfWYu5u1iEDHO6ipUe5qRX71Gws8g7rQPYTLYl5JQJA2Qcq7MdMmHrItNy81EeCZxcaszPtoy1wuTAMF~8G16hjJ9MdHXrinyZRQhDEjYMvcSMZdTDIYXMb8A8QEeg~~D~tpSnM4oDx8tSUSJOOhQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Éric Toledano, Olivier Nakache",
+    "cast": "Louis Garrel, Camille Cottin, Pierre Lottin, Simon Boublil, Alexis Rosenstiehl",
+    "synopsis": "És 1985, Vincent, a punt de complir tretze anys, viu en un suburbi parisenc de classe mitja amb un germà major distant i uns pares en constant conflicte. Ja no és tan nen, però tampoc un adult. La història segueix a Vincent en aquesta particular etapa de la seva vida, descobrint els seus pensaments i dubtes sobre la identitat, l'amistat, la família, la religió, el desig i els primers indicis de l'amor.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "18.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95147"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "12.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95150"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "12.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95151"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "10.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95148"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95152"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "14.20",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95149"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95153"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "BLUE HERON",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/blue_heron-cartel-13501-1920w.jpg?Expires=1799064338&Signature=KSxJqoqqa9sH1jWCc4QzErZ2BKsW~s~0-S7EokQGTAE4BHKQoaD3iuX~nvvowtYWmMXe0agpGhW9W~zkaNcUVm-GbcIglHRTB5ZNvxWbnc3iZfeH-kMS4i~ksgO9tX5Vq0GpX~nevPbvvwa5XbvZ6KhsnFvd4S091AxD0eXoNktrRRb-5-oxHcs-aYS6Qbz~8WTnIWia~Rhe2fX2Y7WQsFP4Zx4ygbR1l6IgW5CQlgY6lqDnUwmdoY5xLhBptamxrcjzkksBqEMGQ-0eNdrBUB2S7vqP-~yftsMLK6SB3~o7ThphmCJKtjct43bYMbdB4TPWo4PQiz2p4HQhILoIlg__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Sophy Romvari",
+    "cast": "Eylul Guven, Réti Iringó, Ádám Tompa, Edik Beddoes, Amy Zimmer, Liam Serg",
+    "synopsis": "A la fi dels anys 90, Sasha, de vuit anys, i la seva família d'immigrants hongaresos es muden a una nova casa a l'illa de Vancouver. El seu nou començament es veu interromput pel comportament cada vegada més perillós de Jeremy, el fill major de la família.",
+    "showtimes": [
+      {
+        "day": "Dv. 4",
+        "sessions": [
+          {
+            "time": "15.25",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95157"
+          }
+        ]
+      },
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "13.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95154"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "12.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95155"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "16.45",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95158"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "10.30",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95165"
+          }
+        ]
+      },
+      {
+        "day": "Dc. 9",
+        "sessions": [
+          {
+            "time": "13.35",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95159"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "10.15",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95156"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL TREN FLUVIAL",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/el_tren_fluvial-cartel-13460-1920w.jpg?Expires=1799064338&Signature=EIEGmQkeGjcEGZL8yTz3gvLQ5LC67Rgt5Kfkcatk-fUrEaerjd2EtenIw5ktoe2MCITbBLKizooHH8N4AEpMs-47iDzMP9504gHfQWSBBhXsnHUT6Pm9wI0NqOQ~J7L~IAwImvYT-mptfFWzdfk4JW41LXCaU-5zJ69FPiaSmSVMIuyeVC8TvRxyzxORRANa-dSNr2GkegxO5LhUc29Uohm2KVQNtHe3vDuDU1ncT-UWWsK4yrzq6R3jdcmDlVT6f-Mk8Ngy6nHUzVaHSMY8ZPOehrVeI3tduyrhjf8wr26wPrSEmDJmxpKJFYUHfakfdkSHTvRYjLPdbLjD03z72w__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Lorenzo Ferro, Lucas Vignale",
+    "cast": "Milo Barría, Rita Pauls, Mariano Barria, Fabian Casas, Lucrecia Pazos",
+    "synopsis": "Milo, de nou anys, viu en un poble remot de l'Argentina on estudia malambo, una dansa folklòrica plena de bravesa. És un ballarí excel·lent, però el seu únic desig és escapar del camp amb tren cap al Buenos Aires dels seus somnis.",
+    "showtimes": [
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "14.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95160"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "14.10",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95161"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95162"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95163"
+          }
+        ]
+      },
+      {
+        "day": "Dj. 10",
+        "sessions": [
+          {
+            "time": "14.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95164"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "EL GATO CON SOMBRERO",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/2026+-+El+gato+con+sombrero+-+The+cat+in+the+hat+-+tt2321555+-+Espa%C3%B1ol+2-1920w.jpg?Expires=1799064338&Signature=MYUO9C0nn5J1ssXAgpHt2~W-bSAXrfY5VZ4D0C2ci6NULDdCMAGNaUmC4sHCCEaHz0CRCAY9S1YSwDN2EcBpelqZiVVH8E1R2vP0Y5Iw5z1hMhDkMcqiPLgOkPCSLYjznk~S8v1XeGAFK83OdnTOADDac5wVo-hlXISqdsFJ86sA6eXVZCp8ccwVKxWy87NEw6yTVgDZpu6kuGkz2cyREY7~Yw7~GNEYhDYYbFlOT6zLfoX69x01ZeOp3KYyCnIRqvswmCtslAhJOjr6IMb6KRrvglk4A2-qvdpJ4p3EC13quFm80cqbMRp9~XT3uHsrcMgzmslzBWQjHDO7nh490A__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Alessandro Carloni, Erica Rivinoja",
+    "cast": "",
+    "synopsis": "Un gat astut porta el caos amb les seves entremaliadures a la vida d'un parell de germans que lidien amb la seva mudança a una nova ciutat.",
+    "showtimes": [
+      {
+        "day": "Ds. 5",
+        "sessions": [
+          {
+            "time": "10.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95003"
+          }
+        ]
+      },
+      {
+        "day": "Dg. 6",
+        "sessions": [
+          {
+            "time": "12.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95004"
+          }
+        ]
+      },
+      {
+        "day": "Dll. 7",
+        "sessions": [
+          {
+            "time": "12.05",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95005"
+          }
+        ]
+      },
+      {
+        "day": "Dt. 8",
+        "sessions": [
+          {
+            "time": "16.00",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=95006"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "DUNE: PARTE TRES",
+    "image": "https://le-cdn.website-editor.net/s/99fc1b625bcf4d27974532eb5603b5d2/dms3rep/multi/opt/dune_parte_tres-cartel-13348-1920w.jpg?Expires=1799064338&Signature=U5fKHyReXw7PNALXsPnvNssCqDr6PZ6fo9rFJBryCkb5IanL3RynFucs9saTAMHvOkN-8Y84TrUTyc1T9h9-lpapr9NwyiT04jLfBXvA14oaWDNqHBRbd0t5RsJqHvXZ7LjkRRiRNR6Kk7qNBUqvUS-gnctpiWQs83YzzGbmksRZMnXKu~JwOX3TnmuDmaFtY-9nmgCImBh5e-mFEcY5fJVOBdjWzowvTg~Dg8lZYdC-kqoubmrgUxyv0cfu7kw3auE~lmzBk56ACi32c65V2df3oRTZ5R2YsGaswtzrwSS8UnvuDKnTjmn557XVZWrWQLKIntPILCQH-ZBVghhloA__&Key-Pair-Id=K2NXBXLF010TJW",
+    "duration": "",
+    "director": "Denis Villeneuve",
+    "cast": "Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy, Javier Bardem, Rebecca Ferguson, Jason Momoa, Ida Brooke, Charlotte Rampling",
+    "synopsis": "Disset anys després del seu ascens al tron, Paul Atreides regna com el Messies des d'Arrakis mentre el gihad lliurat en el seu nom ha segat milers de milions de vides. Turmentat per visions d'una extinció inevitable, ha d'enfrontar una conspiració mortal orquestrada per les Bene Gesserit, els Tleilaxu i la Confraria Espacial. Mentre Chani lídia amb el rebuig a un imperi que no reconeix, el retorn d'un espectre del passat amenaça amb desestabilitzar-lo tot. El Camí Daurat exigeix ara un sacrifici final: la seva humanitat o el caos absolut. La sorra ja no promet redempció, només el pes de profecies fetes fallida.",
+    "showtimes": [
+      {
+        "day": "Dt. 15",
+        "sessions": [
+          {
+            "time": "20.00-ES (Preestrena)",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=90470"
+          },
+          {
+            "time": "20.00-VOSE (Preestrena)",
+            "link": "https://screenbox.koobin.cat/?action=PU_evento&Ev_id=90468"
+          }
+        ]
+      }
+    ]
+  }
+]
